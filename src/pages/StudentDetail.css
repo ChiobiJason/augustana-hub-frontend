@@ -52,7 +52,7 @@
 }
 
 .student-detail-header {
-  background: linear-gradient(to right, var(--color-accent-600), var(--color-accent-700));
+  background: linear-gradient(to right, var(--ua-green), var(--ua-green-dark));
   padding: 1.5rem;
   color: white;
 }

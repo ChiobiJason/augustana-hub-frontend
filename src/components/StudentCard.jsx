@@ -16,7 +16,10 @@ const StudentCard = ({ student, onClick }) => {
     }
   };
 
-  const graduationYear = student.startYear ? student.startYear + 4 : null;
+  // Calculate graduation year (assuming 4-year program)
+  // Convert startYear to number if it's a string
+  const startYearNum = student.startYear ? Number(student.startYear) : null;
+  const graduationYear = startYearNum ? startYearNum + 4 : null;
 
   return (
     <div className="student-card" onClick={handleClick}>

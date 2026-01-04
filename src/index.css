@@ -1,4 +1,4 @@
-/* Design System - Colors */
+/* Design System - University of Alberta Colors */
 :root {
   /* Neutral Colors */
   --color-neutral-50: #fafafa;
@@ -12,17 +12,37 @@
   --color-neutral-800: #262626;
   --color-neutral-900: #171717;
 
-  /* Accent Colors (Blue) */
-  --color-accent-50: #eff6ff;
-  --color-accent-100: #dbeafe;
-  --color-accent-200: #bfdbfe;
-  --color-accent-300: #93c5fd;
-  --color-accent-400: #60a5fa;
-  --color-accent-500: #3b82f6;
-  --color-accent-600: #2563eb;
-  --color-accent-700: #1d4ed8;
-  --color-accent-800: #1e40af;
-  --color-accent-900: #1e3a8a;
+  /* University of Alberta Green (Primary) */
+  --ua-green: #275d38;
+  --ua-green-dark: #1a3a24;
+  --ua-green-darker: #0f2416;
+  --ua-green-light: #3d7a52;
+  --ua-green-lighter: #5a9a6f;
+  --ua-green-50: #e8f0eb;
+  --ua-green-100: #d1e1d7;
+  --ua-green-200: #a3c3af;
+
+  /* University of Alberta Gold (Secondary) */
+  --ua-gold: #fecb00;
+  --ua-gold-dark: #cc9f00;
+  --ua-gold-darker: #997300;
+  --ua-gold-light: #fed533;
+  --ua-gold-lighter: #fee066;
+  --ua-gold-50: #fff9e6;
+  --ua-gold-100: #fff3cc;
+  --ua-gold-200: #ffe799;
+
+  /* Accent Colors (Using U of A Green) */
+  --color-accent-50: var(--ua-green-50);
+  --color-accent-100: var(--ua-green-100);
+  --color-accent-200: var(--ua-green-200);
+  --color-accent-300: var(--ua-green-lighter);
+  --color-accent-400: var(--ua-green-light);
+  --color-accent-500: var(--ua-green);
+  --color-accent-600: var(--ua-green);
+  --color-accent-700: var(--ua-green-dark);
+  --color-accent-800: var(--ua-green-darker);
+  --color-accent-900: var(--ua-green-darker);
 }
 
 /* Base Styles */
@@ -39,7 +59,7 @@ body,
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI",
     "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.6;

@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import Button from '../components/Button';
+import ImageCarousel from '../components/ImageCarousel';
 import './Home.css';
 
 /**
@@ -12,12 +13,74 @@ const Home = () => {
     <div className="home-page">
       {/* Hero Section */}
       <section className="home-hero">
+        {/* Image Carousel - Full Background */}
+        <div className="home-hero-carousel">
+            <ImageCarousel
+              images={[
+                {
+                  src: '/images/hero-carousel/aug1.webp',
+                  alt: 'Augustana Campus - View 1'
+                },
+                {
+                  src: '/images/hero-carousel/aug2.jpg',
+                  alt: 'Augustana Campus - View 2'
+                },
+                {
+                  src: '/images/hero-carousel/aug3.jpg',
+                  alt: 'Augustana Campus - View 3'
+                },
+                {
+                  src: '/images/hero-carousel/aug4.jpg',
+                  alt: 'Augustana Campus - View 4'
+                },
+                {
+                  src: '/images/hero-carousel/aug5.jpg',
+                  alt: 'Augustana Campus - View 5'
+                },
+                {
+                  src: '/images/hero-carousel/aug6.jpg',
+                  alt: 'Augustana Campus - View 6'
+                },
+                {
+                  src: '/images/hero-carousel/aug7.jpg',
+                  alt: 'Augustana Campus - View 7'
+                },
+                {
+                  src: '/images/hero-carousel/aug8.jpg',
+                  alt: 'Augustana Campus - View 8'
+                },
+                {
+                  src: '/images/hero-carousel/aug9.jpg',
+                  alt: 'Augustana Campus - View 9'
+                },
+                {
+                  src: '/images/hero-carousel/aug10.png',
+                  alt: 'Augustana Campus - View 10'
+                },
+                {
+                  src: '/images/hero-carousel/aug11.webp',
+                  alt: 'Augustana Campus - View 11'
+                },
+                {
+                  src: '/images/hero-carousel/aug12.jpg',
+                  alt: 'Augustana Campus - View 12'
+                }
+              ]}
+              autoSlideInterval={5000}
+              showArrows={false}
+            />
+        </div>
+
+        {/* Overlay for better text readability */}
+        <div className="home-hero-overlay"></div>
+
+        {/* Text Content - Overlaid on top */}
         <div className="home-hero-content">
-          <div className="home-hero-text">
-            <h1 className="home-hero-title">Augustana Hub</h1>
-            <p className="home-hero-subtitle">
-              Discover and connect with students at Augustana Campus.
-            </p>
+            <div className="home-hero-text">
+              <h1 className="home-hero-title">Augustana Hub</h1>
+              <p className="home-hero-subtitle">
+                Discover and connect with students at Augustana Campus.
+              </p>
             <div className="home-hero-buttons">
               <Button variant="primary" size="lg" onClick={() => navigate('/register')}>
                 Sign Up
