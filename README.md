@@ -3,15 +3,21 @@
 The frontend for **Augustana Hub**, a student discovery platform for Augustana Campus.  
 This React application allows users to **register student profiles** and **browse other students** using filters such as course, start year, and demographics.
 
-This frontend connects to a **Spring Boot + PostgreSQL REST API** and focuses on usability, clarity, and clean UI architecture.
+This frontend connects to a **Spring Boot + PostgreSQL REST API** and features a modern, responsive design with clean UI architecture.
 
 ---
 
 ## 🚀 Features (V1)
 
-- Landing page with clear entry points (Sign Up / Explore)
-- Student registration form
-- Browse students in a card-based layout
+### Pages
+- **Landing Page** with hero section, "How It Works" guide, stats, and call-to-action
+- **Student Registration** form with validation and success state
+- **Explore Students** page with advanced filtering sidebar
+- **Student Detail** page with comprehensive profile information
+
+### Functionality
+- Student registration with required and optional fields
+- Browse students in a modern card-based grid layout
 - Filter students by:
   - First Name
   - Last Name
@@ -20,9 +26,17 @@ This frontend connects to a **Spring Boot + PostgreSQL REST API** and focuses on
   - Country
   - Ethnicity
   - Gender
-- Student detail page
-- Responsive layout
+- Real-time filtering with URL query parameters
+- Responsive design (mobile-first, desktop-optimized)
 - Clean separation between UI and API logic
+
+### Design Features
+- Modern design system with neutral and accent color scheme
+- Reusable UI components (Button, Input, Select)
+- SVG icons throughout the interface
+- Gradient backgrounds and smooth transitions
+- Sticky navigation header
+- Loading and error states
 
 > **Note:** Authentication is intentionally excluded in V1.
 
@@ -30,12 +44,12 @@ This frontend connects to a **Spring Boot + PostgreSQL REST API** and focuses on
 
 ## 🧱 Tech Stack
 
-- **React**
-- **Vite**
-- **JavaScript**
-- **Axios**
-- **React Router**
-- **CSS**
+- **React 19** - UI library
+- **Vite** - Build tool and dev server
+- **JavaScript (ES6+)** - No TypeScript (backend is Spring Boot)
+- **Axios** - HTTP client for API calls
+- **React Router** - Client-side routing
+- **CSS** - Custom design system with CSS variables
 
 ---
 
@@ -43,17 +57,24 @@ This frontend connects to a **Spring Boot + PostgreSQL REST API** and focuses on
 
 ```text
 src/
- ├─ api/              # API configuration
  ├─ components/       # Reusable UI components
+ │   ├─ Button.jsx          # Button component with variants
+ │   ├─ Input.jsx           # Input field component
+ │   ├─ Select.jsx          # Select dropdown component
+ │   ├─ Navbar.jsx          # Navigation header
+ │   ├─ StudentCard.jsx     # Student card display
+ │   └─ FilterPanel.jsx     # Filter sidebar component
  ├─ pages/            # Route-level pages
- │   ├─ Home.jsx
- │   ├─ Register.jsx
- │   ├─ Explore.jsx
- │   └─ StudentDetail.jsx
+ │   ├─ Home.jsx            # Landing page with hero, stats, CTA
+ │   ├─ Register.jsx        # Student registration form
+ │   ├─ Explore.jsx          # Student browsing with filters
+ │   └─ StudentDetail.jsx   # Individual student profile
  ├─ services/         # API service layer
- │   └─ studentService.js
- ├─ App.jsx
- └─ main.jsx
+ │   └─ studentService.js   # Centralized API calls
+ ├─ App.jsx           # Main app with routing
+ ├─ App.css           # App-level styles
+ ├─ index.css         # Global styles and design system
+ └─ main.jsx          # Application entry point
 ```
 
 ---

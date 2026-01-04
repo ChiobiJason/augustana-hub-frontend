@@ -1,0 +1,124 @@
+.student-card {
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--color-neutral-200);
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .student-card {
+    padding: 1.5rem;
+  }
+}
+
+.student-card:hover {
+  border-color: var(--color-accent-400);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.student-card-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .student-card-content {
+    gap: 1rem;
+  }
+}
+
+.student-card-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--color-accent-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-accent-600);
+}
+
+@media (min-width: 640px) {
+  .student-card-avatar {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+.student-card-avatar svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .student-card-avatar svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+.student-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.student-card-name {
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.student-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  margin-bottom: 0.75rem;
+}
+
+.student-card-detail {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-neutral-600);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 640px) {
+  .student-card-detail {
+    font-size: 1rem;
+  }
+}
+
+.student-card-detail svg {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  color: var(--color-neutral-600);
+}
+
+.student-card-detail-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.student-card-badge {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.75rem;
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-700);
+  border-radius: 9999px;
+}
+
+@media (min-width: 640px) {
+  .student-card-badge {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.875rem;
+  }
+}
